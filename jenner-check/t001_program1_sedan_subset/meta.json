@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_program1_sedan_subset",
+  "source_file": "program1.sas",
+  "source_blob_sha": "8b3a004e5d53c0a2bd6e2d19594a934ccf1203fd",
+  "source_commit": "b34e219e75a53c1cc80e642809e60eb72732f060",
+  "notes": "Subsetting-IF data step over sashelp.cars; script is byte-identical to program1.sas, run with obs=100 autoexec."
+}
